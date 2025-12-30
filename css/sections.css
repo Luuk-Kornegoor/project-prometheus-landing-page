@@ -1,0 +1,239 @@
+/* Mystery Section */
+.mystery-section {
+    background: linear-gradient(135deg, rgba(28, 28, 28, 1), rgba(42, 42, 42, 1));
+    position: relative;
+}
+
+.mystery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mystery-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    grid-column: 1 / -1;
+}
+
+.mystery-split img {
+    width: 70%;
+    height: auto;
+    grid-column: 1 / -1;
+    transition: transform var(--transition);
+    margin: 0 auto;
+}
+
+.mystery-split:hover img {
+    transform: scale(1.05);
+}
+
+.mystery-content {
+    text-align: center;
+    padding: 2rem;
+}
+
+.mystery-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-blue);
+}
+
+.mystery-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.mystery-text {
+    color: var(--primary-gold);
+    font-weight: 600;
+}
+
+/* Why Prometheus Section */
+.why-prometheus-section {
+    background: linear-gradient(135deg, rgba(28, 28, 28, 1), rgba(42, 42, 42, 1));
+    position: relative;
+}
+
+.why-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.why-image {
+    position: relative;
+}
+
+.why-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 40px rgba(0, 191, 255, 0.3);
+    transition: box-shadow var(--transition);
+}
+
+.why-image:hover img {
+    box-shadow: 0 0 60px rgba(0, 191, 255, 0.6), 0 0 40px rgba(255, 215, 0, 0.3);
+}
+
+.why-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-gold);
+}
+
+.why-content p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.why-content .highlight {
+    color: var(--primary-blue);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.why-content .question {
+    color: var(--primary-gold);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+/* Invitation Section */
+.invitation-section {
+    background: linear-gradient(135deg, rgba(0, 191, 255, 0.05), rgba(255, 215, 0, 0.05));
+    position: relative;
+}
+
+.invitation-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.lockbox {
+    position: relative;
+}
+
+.lockbox img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 50px rgba(0, 191, 255, 0.4), 0 0 30px rgba(255, 215, 0, 0.2);
+    animation: lockbox-glow 3s ease-in-out infinite;
+}
+
+@keyframes lockbox-glow {
+    0%, 100% {
+        box-shadow: 0 0 50px rgba(0, 191, 255, 0.4), 0 0 30px rgba(255, 215, 0, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 70px rgba(0, 191, 255, 0.6), 0 0 50px rgba(255, 215, 0, 0.4);
+    }
+}
+
+.invitation-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-blue);
+}
+
+.invitation-content p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.invitation-content .responsibility {
+    color: var(--primary-gold);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Footer */
+.footer {
+    background: rgba(28, 28, 28, 0.98);
+    border-top: 2px solid var(--primary-blue);
+    padding: 3rem 2rem;
+    margin-top: 5rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.footer-content {
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-logo {
+    flex-shrink: 0;
+}
+
+.footer-logo img {
+    height: 50px;
+    width: auto;
+}
+
+.footer-tagline {
+    color: var(--primary-gold);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--primary-blue);
+    border-radius: 50%;
+    transition: all var(--transition);
+}
+
+.social-icon:hover {
+    background: var(--primary-blue);
+    transform: scale(1.1);
+}
+
+.social-icon img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.footer-copyright {
+    text-align: right;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+}

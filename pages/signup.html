@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Project Prometheus</title>
+    
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .signup-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            margin-top: 60px;
+        }
+
+        .signup-form {
+            background: rgba(42, 42, 42, 0.95);
+            border: 2px solid var(--primary-blue);
+            border-radius: 8px;
+            padding: 3rem;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.2);
+        }
+
+        .signup-form h1 {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--primary-blue);
+            border-radius: 4px;
+            background: rgba(28, 28, 28, 0.8);
+            color: var(--text-light);
+            font-family: 'Open Sans', sans-serif;
+            transition: border-color var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 10px rgba(0, 191, 255, 0.3);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-gold));
+            color: var(--dark-gray);
+            border: none;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all var(--transition);
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover {
+            box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+            transform: scale(1.02);
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+
+        .back-link a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: color var(--transition);
+        }
+
+        .back-link a:hover {
+            color: var(--primary-gold);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../assets/images/logo.png" alt="Project Prometheus">
+                <span>PROMETHEUS</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="signup-container">
+        <form class="signup-form" method="POST" action="#" name="signupForm">
+            <h1>Ready to Explore?</h1>
+            
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="interest">What intrigues you most?</label>
+                <textarea id="interest" name="interest" placeholder="Tell us what sparked your interest..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Join the Exploration</button>
+
+            <div class="back-link">
+                <p>Curious? <a href="../index.html">Back to Home</a></p>
+            </div>
+        </form>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
