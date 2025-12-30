@@ -76,7 +76,3 @@ Update the form submission handler in `js/main.js` to connect to your backend AP
 - Consider lazy-loading for below-the-fold images
 - Minify CSS and JavaScript for production
 - Use a CDN for assets
-
-## License
-
-This project is part of Project Prometheus.
